@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "iguana-connector",
   "version": "0.1.0",
   "name": "Iguana",
@@ -178,6 +178,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -240,9 +241,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -356,17 +354,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -432,10 +425,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ProviderConnectionList",
         "type": "object",
         "x-sdl": "entity"
@@ -594,6 +583,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -656,9 +646,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -767,17 +754,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -843,10 +825,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LicensePortalConnectionList",
         "type": "object",
         "x-sdl": "entity"
@@ -881,17 +859,12 @@
           "LicenseEntry": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -953,10 +926,6 @@
                 "type": "object"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "LicenseEntry",
             "type": "object",
             "x-sdl": "entity"
@@ -964,17 +933,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1040,10 +1004,6 @@
             "type": "array"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LicenseList",
         "type": "object",
         "x-sdl": "entity"
@@ -1076,17 +1036,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1155,10 +1110,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "InstanceLicenseDetail",
         "type": "object",
         "x-sdl": "entity"
@@ -1211,17 +1162,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1283,10 +1229,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LicenseActivationResult",
         "type": "object",
         "x-sdl": "entity"
@@ -1325,17 +1267,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1397,10 +1334,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LicenseActivationResult",
         "type": "object",
         "x-sdl": "entity"
@@ -1453,17 +1386,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1525,10 +1453,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LicenseActivationResult",
         "type": "object",
         "x-sdl": "entity"
@@ -1569,17 +1493,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1648,10 +1567,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "InstanceLicenseDetail",
         "type": "object",
         "x-sdl": "entity"
@@ -1686,17 +1601,12 @@
           "ChannelInfo": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1763,10 +1673,6 @@
                 "type": "object"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "ChannelInfo",
             "type": "object",
             "x-sdl": "entity"
@@ -1774,17 +1680,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1861,10 +1762,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ServerStatus",
         "type": "object",
         "x-sdl": "entity"
@@ -1911,17 +1808,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1988,10 +1880,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelInfo",
         "type": "object",
         "x-sdl": "entity"
@@ -2038,17 +1926,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2115,10 +1998,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelInfo",
         "type": "object",
         "x-sdl": "entity"
@@ -2155,17 +2034,12 @@
           "ChannelInfo": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2232,10 +2106,6 @@
                 "type": "object"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "ChannelInfo",
             "type": "object",
             "x-sdl": "entity"
@@ -2243,17 +2113,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2330,10 +2195,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ServerStatus",
         "type": "object",
         "x-sdl": "entity"
@@ -2370,17 +2231,12 @@
           "ChannelInfo": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2447,10 +2303,6 @@
                 "type": "object"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "ChannelInfo",
             "type": "object",
             "x-sdl": "entity"
@@ -2458,17 +2310,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2545,10 +2392,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ServerStatus",
         "type": "object",
         "x-sdl": "entity"
@@ -2581,17 +2424,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2675,10 +2513,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "VersionInfo",
         "type": "object",
         "x-sdl": "entity"
@@ -2711,17 +2545,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2784,10 +2613,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ServerSalt",
         "type": "object",
         "x-sdl": "entity"
@@ -2838,17 +2663,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2921,10 +2741,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelConfig",
         "type": "object",
         "x-sdl": "entity"
@@ -2975,17 +2791,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3058,10 +2869,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelConfig",
         "type": "object",
         "x-sdl": "entity"
@@ -3126,17 +2933,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3203,10 +3005,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelInfo",
         "type": "object",
         "x-sdl": "entity"
@@ -3265,17 +3063,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3342,10 +3135,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ChannelInfo",
         "type": "object",
         "x-sdl": "entity"
@@ -3403,6 +3192,7 @@
             "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3465,9 +3255,6 @@
             "type": "boolean"
           }
         },
-        "required": [
-          "title"
-        ],
         "title": "DeleteResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3518,17 +3305,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3596,10 +3378,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ProjectExport",
         "type": "object",
         "x-sdl": "entity"
@@ -3652,17 +3430,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3736,10 +3509,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ImportProjectResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3786,17 +3555,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3875,10 +3639,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "MilestoneResult",
         "type": "object",
         "x-sdl": "entity"
@@ -3973,17 +3733,12 @@
           "LogEntry": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4072,10 +3827,6 @@
                 "type": "object"
               }
             },
-            "required": [
-              "id",
-              "title"
-            ],
             "title": "LogEntry",
             "type": "object",
             "x-sdl": "entity"
@@ -4083,17 +3834,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4164,10 +3910,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "LogQueryResult",
         "type": "object",
         "x-sdl": "entity"
@@ -4200,17 +3942,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4273,10 +4010,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "ServerConfig",
         "type": "object",
         "x-sdl": "entity"
@@ -4309,17 +4042,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4382,10 +4110,6 @@
             "type": "string"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "PerformanceStats",
         "type": "object",
         "x-sdl": "entity"
@@ -4418,17 +4142,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4520,10 +4239,6 @@
             "type": "object"
           }
         },
-        "required": [
-          "id",
-          "title"
-        ],
         "title": "IguanaAuditReport",
         "type": "object",
         "x-sdl": "entity"
@@ -4538,7 +4253,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 337,
+  "icon_size_bytes": 2098,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -4566,15 +4281,6 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "iguana_connect",
       "slot": "left",
       "title": "Iguana",
@@ -4582,6 +4288,8 @@
       "icon": "",
       "refresh": "manual",
       "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60,
       "default_width": 320,
       "min_width": 260,
       "max_width": 420
@@ -4593,7 +4301,9 @@
       "tree": {},
       "icon": "🦎",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "iguana_settings",
@@ -4602,7 +4312,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "iguana_help",
@@ -4611,7 +4323,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
